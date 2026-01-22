@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+}
+.Logo {
+    height: 40px;
+}
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color:inherit ;
+    padding: 5px 10px;
+    transition: 0.5s;
+}
+
+.menu a:hover{
+    color: #5651E9;
+    border-radius: 8px;
+    background-color: #F9FAFB;
+}
+.account {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.account i{
+    border-radius: 100%;
+    background-color: aquamarine;
+    padding: 8px;
+    font-size: 14px;
+    
+}
+.banner {
+    background-color: #5651E9;
+    color: #fff;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.list-tab{
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    margin: 30px 20px;
+}
+
+.tab-item{
+    border-radius: 7px;
+    border: 0.6px solid rgba(0, 0, 0, 0.155);
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.tab-item:hover{
+    background-color: #5651E9;
+    color: #fff;
+}
+@media screen and (max-width : 480px) {
+    .header{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+    }
+    .menu{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+    .account{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .banner{
+        text-align: center;
+    }
+
+    .list-tab{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tab-item{
+        text-align: center;
+    }
+}
